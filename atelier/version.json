@@ -1,0 +1,18 @@
+{
+ "build": 5,
+ "version": "1.4",
+ "file": "app.html",
+ "notes": [
+  "🔔 Update pop-up works again — you'll see new updates as soon as they're out",
+  "⬆️ Tap 'Later' and an Update button stays on the home screen",
+  "🔄 Checks for updates again whenever you reopen the app"
+ ],
+ "minNative": 5,
+ "native": {
+  "build": 5,
+  "version": "1.4",
+  "url": "https://github.com/clarkremodesign-pixel/clarkremodesign-pixel.github.io/raw/main/atelier/Atelier.apk",
+  "direct": "https://raw.githubusercontent.com/clarkremodesign-pixel/clarkremodesign-pixel.github.io/main/atelier/Atelier.apk"
+ },
+ "size": 1692453
+}
