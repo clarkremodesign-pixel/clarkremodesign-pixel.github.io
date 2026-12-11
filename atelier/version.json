@@ -1,11 +1,11 @@
 {
- "build": 9,
- "version": "1.8",
+ "build": 10,
+ "version": "1.9",
  "file": "app.html",
  "notes": [
-  "☀️ Rotation rings: tap any part of the mannequin and coloured rings appear — drag one to turn that part one clear way",
-  "🔴 Bend forward / back · 🟢 Twist · 🔵 Side — no more guessing which way it will move",
-  "🎚️ The matching sliders now have the same colours"
+  "💻 Atelier is now on Mac too — with drawing-tablet support (pressure, tilt, eraser end)",
+  "✏️ Flip your tablet pen to erase; flip back to keep drawing",
+  "🖐️ Mac trackpad: two-finger scroll to move, pinch to zoom, ⌥ + scroll to rotate"
  ],
  "minNative": 5,
  "native": {
@@ -14,5 +14,5 @@
   "url": "https://github.com/clarkremodesign-pixel/clarkremodesign-pixel.github.io/raw/main/atelier/Atelier.apk",
   "direct": "https://raw.githubusercontent.com/clarkremodesign-pixel/clarkremodesign-pixel.github.io/main/atelier/Atelier.apk"
  },
- "size": 1714361
+ "size": 1715147
 }
