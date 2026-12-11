@@ -1,11 +1,12 @@
 {
- "build": 12,
- "version": "1.11",
+ "build": 13,
+ "version": "1.12",
  "file": "app.html",
  "notes": [
-  "📱 Phone held sideways: the size / opacity sliders no longer cover the toolbar — everything fits",
-  "🪆 3D studio on phones: controls move to the side in landscape so the mannequin is bigger",
-  "📱 Upright phones: all 3D tabs (Head, Hands, Body, Shapes, My art) now fit on screen"
+  "Animation helpers (✨ Helpers in the timeline): 16 mouth shapes, eye/brow and full-face expressions you can stamp on a frame",
+  "Auto lip-sync: type a line (Tagalog or English) and it makes talking frames with blinks",
+  "Auto in-betweens (move, size, spin, fade with easing), plus reverse, ping-pong, repeat, slower/faster",
+  "Charts for mouths, expressions, timing and walk cycle. Keys: , . P O N D"
  ],
  "minNative": 5,
  "native": {
@@ -14,5 +15,5 @@
   "url": "https://github.com/clarkremodesign-pixel/clarkremodesign-pixel.github.io/raw/main/atelier/Atelier.apk",
   "direct": "https://raw.githubusercontent.com/clarkremodesign-pixel/clarkremodesign-pixel.github.io/main/atelier/Atelier.apk"
  },
- "size": 1720302
+ "size": 1752159
 }
