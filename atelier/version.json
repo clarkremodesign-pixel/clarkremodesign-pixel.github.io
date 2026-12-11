@@ -1,12 +1,11 @@
 {
- "build": 11,
- "version": "1.10",
+ "build": 12,
+ "version": "1.11",
  "file": "app.html",
  "notes": [
-  "👁 Hide controls: one tap on the eye button (or Tab on Mac) for a clean, full canvas — tap again to bring them back",
-  "🫥 Optional: fade the controls while you draw (Settings → Controls)",
-  "✋ Left-handed? Move the size / opacity sliders to the right",
-  "🪆 3D studio: hide the side panel to see the whole mannequin"
+  "📱 Phone held sideways: the size / opacity sliders no longer cover the toolbar — everything fits",
+  "🪆 3D studio on phones: controls move to the side in landscape so the mannequin is bigger",
+  "📱 Upright phones: all 3D tabs (Head, Hands, Body, Shapes, My art) now fit on screen"
  ],
  "minNative": 5,
  "native": {
@@ -15,5 +14,5 @@
   "url": "https://github.com/clarkremodesign-pixel/clarkremodesign-pixel.github.io/raw/main/atelier/Atelier.apk",
   "direct": "https://raw.githubusercontent.com/clarkremodesign-pixel/clarkremodesign-pixel.github.io/main/atelier/Atelier.apk"
  },
- "size": 1718679
+ "size": 1720302
 }
